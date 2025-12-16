@@ -1,0 +1,6 @@
+{
+  "name": "Copy of Copy of 2D Technical Drawing App",
+  "description": "A web-based application for creating simple 2D technical drawings. Users can select various shapes, define their dimensions and position, and draw them on a gridded canvas with a coordinate system.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
